@@ -13,6 +13,9 @@ A small React + Vite project that demonstrates the core React hooks with interac
 - `useCallback` demonstrated in `CallbackHook`
 - `useImperativeHandle` demonstrated in `ImperativeHandleHook`
 - `useLayoutEffect` demonstrated in `LayoutEffectHook`
+- `useId` demonstrated in `IdHookComponent`
+- `useTransition` demonstrated in `SearchWithTransition`
+- `useDeferredValue` demonstrated in `DeferredSearch`
 
 Each component is designed to show the basic purpose of the hook, along with a simple usage example.
 

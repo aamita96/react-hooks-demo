@@ -10,6 +10,9 @@ import MemoHook from './components/MemoHook';
 import CallbackHook from './components/CallbackHook';
 import ImperativeHandleHook from './components/ImperativeHandleHook';
 import LayoutEffectHook from './components/LayoutEffectHook';
+import IdHookComponent from './components/IdHookComponent';
+import SearchWithTransition from './components/SearchWithTransition';
+import DeferredSearch from './components/DeferredSearch';
 
 
 function App() {
@@ -42,6 +45,12 @@ function App() {
       <ImperativeHandleHook />
 
       <LayoutEffectHook />
+
+      <IdHookComponent />
+
+      <SearchWithTransition />
+
+      <DeferredSearch />
     </>
   )
 }
