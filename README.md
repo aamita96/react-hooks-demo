@@ -50,7 +50,3 @@ npm run dev
 ## Why this repository is useful
 
 This repository is ideal for learning or teaching React hooks in a lightweight Vite setup. It is also useful as a quick reference for understanding hook behavior and when to use each hook in component-driven applications.
-
-## Recommended description for the Git repository
-
-`React Hooks demo app built with Vite — interactive examples of useState, useEffect, useContext, useRef, useReducer, useMemo, useCallback, useImperativeHandle, and useLayoutEffect.`
